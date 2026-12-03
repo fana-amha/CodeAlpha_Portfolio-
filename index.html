@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Fana Amha — Frontend Web Developer showcasing projects, technical skills, resume, and contact information." />
+  <title>Fana Amha | Web Developer Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#top" class="brand" aria-label="Fana Amha Home">
+        <span class="brand-mark">FA</span>
+        <span class="brand-text">Fana Amha</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle light and dark theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Hire Me</a>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#resume" class="mobile-nav-link">Resume</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="mailto:fanaamha00@gmail.com" class="btn btn-primary btn-full">fanaamha00@gmail.com</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Web Development Internships &amp; Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&apos;m <span class="accent-text">Fana Amha</span>.<br />
+            I craft clean, responsive web experiences.
+          </h1>
+
+          <p class="hero-subtitle">
+            Frontend Web Developer focused on semantic HTML, expressive CSS, and interactive JavaScript.
+            I build fast, accessible interfaces that feel effortless across every screen size.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#resume" class="btn btn-outline">
+              <span>View Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-value">HTML5 / CSS3</span>
+              <span class="metric-label">Semantic &amp; Responsive</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric">
+              <span class="metric-value">JavaScript</span>
+              <span class="metric-label">Interactive UI &amp; DOM</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric">
+              <span class="metric-value">Git &amp; GitHub</span>
+              <span class="metric-label">Version Control</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait of Fana Amha"
+                class="portrait-img"
+                width="360"
+                height="460"
+              />
+            </div>
+            <div class="portrait-badge">
+              <span class="mono-tag">PORTFOLIO // 2026</span>
+              <strong>Fana Amha</strong>
+              <span>Frontend Developer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 5v14M5 12l7 7 7-7"></path>
+        </svg>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / ABOUT</span>
+          <h2 class="section-title">Building thoughtful interfaces with clarity and craft.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="lead-paragraph">
+              I&apos;m a passionate web developer dedicated to turning ideas into clean, usable, and visually
+              compelling websites. My work blends solid engineering fundamentals with careful attention to
+              typography, layout hierarchy, and motion.
+            </p>
+            <p>
+              Whether designing a responsive landing page from scratch or adding interactive state and
+              animations in vanilla JavaScript, I focus on writing maintainable code that performs well on
+              both desktop and mobile devices.
+            </p>
+
+            <div class="pillars-grid">
+              <article class="pillar-card">
+                <div class="pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+                    <path d="M8 20h8M12 18v2"></path>
+                  </svg>
+                </div>
+                <h3>Responsive First</h3>
+                <p>Fluid CSS Grid and Flexbox layouts tailored for phones, tablets, and wide displays.</p>
+              </article>
+
+              <article class="pillar-card">
+                <div class="pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                  </svg>
+                </div>
+                <h3>Smooth Motion</h3>
+                <p>Subtle scroll reveals, purposeful hover transitions, and reduced-motion accessibility.</p>
+              </article>
+
+              <article class="pillar-card">
+                <div class="pillar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <h3>Clean Code</h3>
+                <p>Semantic markup, modular stylesheets, and readable JavaScript ready for collaboration.</p>
+              </article>
+            </div>
+          </div>
+
+          <aside class="about-card reveal reveal-delay">
+            <h3 class="card-heading">Quick Profile</h3>
+            <dl class="profile-list">
+              <div class="profile-row">
+                <dt>Name</dt>
+                <dd>Fana Amha</dd>
+              </div>
+              <div class="profile-row">
+                <dt>Focus</dt>
+                <dd>Frontend &amp; UI Development</dd>
+              </div>
+              <div class="profile-row">
+                <dt>Email</dt>
+                <dd><a href="mailto:fanaamha00@gmail.com">fanaamha00@gmail.com</a></dd>
+              </div>
+              <div class="profile-row">
+                <dt>GitHub</dt>
+                <dd><a href="https://github.com/fana-amha" target="_blank" rel="noopener noreferrer">@fana-amha</a></dd>
+              </div>
+              <div class="profile-row">
+                <dt>Availability</dt>
+                <dd><span class="tag-inline">Open for Opportunities</span></dd>
+              </div>
+            </dl>
+            <a href="#contact" class="btn btn-outline btn-full">Let&apos;s Collaborate</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 / SKILLS</span>
+          <h2 class="section-title">Technical toolkit &amp; core capabilities.</h2>
+          <p class="section-desc">
+            A balanced foundation across frontend engineering, responsive styling, interactive scripting, and developer workflows.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-category">Frontend Core</span>
+              <span class="mono-tag">01</span>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-meter" data-level="92">
+                <div class="skill-meter-top">
+                  <span>HTML5 &amp; Semantic Markup</span>
+                  <span>92%</span>
+                </div>
+                <div class="meter-track"><div class="meter-fill"></div></div>
+              </div>
+              <div class="skill-meter" data-level="90">
+                <div class="skill-meter-top">
+                  <span>CSS3, Flexbox &amp; Grid</span>
+                  <span>90%</span>
+                </div>
+                <div class="meter-track"><div class="meter-fill"></div></div>
+              </div>
+              <div class="skill-meter" data-level="84">
+                <div class="skill-meter-top">
+                  <span>JavaScript (ES6+) &amp; DOM</span>
+                  <span>84%</span>
+                </div>
+                <div class="meter-track"><div class="meter-fill"></div></div>
+              </div>
+            </div>
+            <div class="chip-group">
+              <span class="chip">Accessibility (ARIA)</span>
+              <span class="chip">Web Forms</span>
+              <span class="chip">Fetch API</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal reveal-delay">
+            <div class="skill-card-head">
+              <span class="skill-category">Design &amp; Motion</span>
+              <span class="mono-tag">02</span>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-meter" data-level="88">
+                <div class="skill-meter-top">
+                  <span>Responsive UI Design</span>
+                  <span>88%</span>
+                </div>
+                <div class="meter-track"><div class="meter-fill"></div></div>
+              </div>
+              <div class="skill-meter" data-level="85">
+                <div class="skill-meter-top">
+                  <span>CSS Animations &amp; Transitions</span>
+                  <span>85%</span>
+                </div>
+                <div class="meter-track"><div class="meter-fill"></div></div>
+              </div>
+              <div class="skill-meter" data-level="80">
+                <div class="skill-meter-top">
+                  <span>Wireframing &amp; Prototyping</span>
+                  <span>80%</span>
+                </div>
+                <div class="meter-track"><div class="meter-fill"></div></div>
+              </div>
+            </div>
+            <div class="chip-group">
+              <span class="chip">Design Systems</span>
+              <span class="chip">Typography</span>
+              <span class="chip">Dark / Light Themes</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-category">Tools &amp; Deployment</span>
+              <span class="mono-tag">03</span>
+            </div>
+            <div class="skill-bars">
+              <div class="skill-meter" data-level="86">
+                <div class="skill-meter-top">
+                  <span>Git &amp; GitHub</span>
+                  <span>86%</span>
+                </div>
+                <div class="meter-track"><div class="meter-fill"></div></div>
+              </div>
+              <div class="skill-meter" data-level="82">
+                <div class="skill-meter-top">
+                  <span>GitHub Pages &amp; Netlify</span>
+                  <span>82%</span>
+                </div>
+                <div class="meter-track"><div class="meter-fill"></div></div>
+              </div>
+              <div class="skill-meter" data-level="80">
+                <div class="skill-meter-top">
+                  <span>Browser DevTools &amp; Debugging</span>
+                  <span>80%</span>
+                </div>
+                <div class="meter-track"><div class="meter-fill"></div></div>
+              </div>
+            </div>
+            <div class="chip-group">
+              <span class="chip">VS Code</span>
+              <span class="chip">Chrome DevTools</span>
+              <span class="chip">Performance</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-index">03 / PROJECTS</span>
+            <h2 class="section-title">Selected work &amp; interactive builds.</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend UI</button>
+            <button type="button" class="filter-btn" data-filter="interactive" role="tab" aria-selected="false">Interactive JS</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-category="frontend interactive">
+            <div class="project-preview preview-rose">
+              <div class="preview-mockup">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-hero-lines">
+                  <div class="line-lg"></div>
+                  <div class="line-md"></div>
+                  <div class="line-pill"></div>
+                </div>
+              </div>
+              <span class="project-year">2026</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono-tag">HTML · CSS · JS</span>
+                <span class="project-type">Portfolio</span>
+              </div>
+              <h3 class="project-title">Personal Developer Portfolio</h3>
+              <p class="project-desc">
+                Responsive portfolio built for CodeAlpha featuring theme switching, smooth scroll spy,
+                filterable project gallery, and print-ready resume layout.
+              </p>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn" data-project="portfolio">
+                  Project Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
+                </button>
+                <a href="https://github.com/fana-amha/CodeAlpha_Portfolio" target="_blank" rel="noopener noreferrer" class="btn-link">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal reveal-delay" data-category="interactive">
+            <div class="project-preview preview-slate">
+              <div class="preview-mockup">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-grid">
+                  <div class="mini-tile"></div>
+                  <div class="mini-tile"></div>
+                  <div class="mini-tile wide"></div>
+                </div>
+              </div>
+              <span class="project-year">2026</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono-tag">JavaScript · LocalStorage</span>
+                <span class="project-type">Web App</span>
+              </div>
+              <h3 class="project-title">TaskFlow Productivity Board</h3>
+              <p class="project-desc">
+                Interactive task manager with priority tags, status filtering, keyboard shortcuts, and
+                persistent browser storage for daily sprint planning.
+              </p>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn" data-project="taskflow">
+                  Project Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
+                </button>
+                <a href="https://github.com/fana-amha" target="_blank" rel="noopener noreferrer" class="btn-link">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="frontend">
+            <div class="project-preview preview-amber">
+              <div class="preview-mockup">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-gallery">
+                  <div class="gal-card"></div>
+                  <div class="gal-card"></div>
+                  <div class="gal-card"></div>
+                </div>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono-tag">HTML5 · CSS Grid</span>
+                <span class="project-type">UI Showcase</span>
+              </div>
+              <h3 class="project-title">Curated Image Gallery &amp; Lightbox</h3>
+              <p class="project-desc">
+                Masonry-inspired responsive gallery with category filters, smooth hover zoom overlays,
+                and an accessible keyboard-navigable lightbox viewer.
+              </p>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn" data-project="gallery">
+                  Project Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
+                </button>
+                <a href="https://github.com/fana-amha" target="_blank" rel="noopener noreferrer" class="btn-link">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal reveal-delay" data-category="interactive frontend">
+            <div class="project-preview preview-indigo">
+              <div class="preview-mockup">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-calc">
+                  <div class="calc-screen"></div>
+                  <div class="calc-keys">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+              <span class="project-year">2025</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono-tag">CSS · Vanilla JS</span>
+                <span class="project-type">Utility App</span>
+              </div>
+              <h3 class="project-title">Smart Scientific Calculator</h3>
+              <p class="project-desc">
+                Precision web calculator supporting keyboard input, expression history, responsive button
+                feedback, and clean error handling.
+              </p>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn" data-project="calculator">
+                  Project Details
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
+                </button>
+                <a href="https://github.com/fana-amha" target="_blank" rel="noopener noreferrer" class="btn-link">
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="section section-alt" id="resume">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-index">04 / RESUME</span>
+            <h2 class="section-title">Experience, education &amp; milestones.</h2>
+          </div>
+
+          <button type="button" class="btn btn-primary" id="printResumeBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download / Print Resume</span>
+          </button>
+        </div>
+
+        <div class="resume-grid">
+          <div class="timeline-col reveal">
+            <h3 class="timeline-heading">Experience</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-date">2026 — Present</span>
+                <h4>Web Development Intern · CodeAlpha</h4>
+                <p>
+                  Designing and building responsive frontend web applications using HTML5, CSS3, and
+                  JavaScript with emphasis on UI polish, clean structure, and GitHub deployment.
+                </p>
+                <ul class="timeline-points">
+                  <li>Developed interactive portfolio, gallery, and utility web apps from scratch.</li>
+                  <li>Implemented accessible navigation, smooth scroll animations, and mobile-first grids.</li>
+                </ul>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">2024 — 2025</span>
+                <h4>Freelance &amp; Personal Web Projects</h4>
+                <p>
+                  Created landing pages, interactive UI components, and responsive web prototypes while
+                  sharpening debugging and cross-browser testing practices.
+                </p>
+                <ul class="timeline-points">
+                  <li>Built reusable CSS design tokens for dark and light themes.</li>
+                  <li>Managed source code and versioning workflows using Git and GitHub.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="timeline-col reveal reveal-delay">
+            <h3 class="timeline-heading">Education &amp; Certifications</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-date">Ongoing</span>
+                <h4>B.Sc. in Computer Science / Software Engineering</h4>
+                <p>
+                  Coursework spanning web technologies, algorithms, data structures, human-computer
+                  interaction, and software design principles.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">2025</span>
+                <h4>Responsive Web Design &amp; JavaScript Foundations</h4>
+                <p>
+                  Hands-on training covering semantic HTML, modern CSS layout systems, DOM manipulation,
+                  and responsive design best practices.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">05 / CONTACT</span>
+          <h2 class="section-title">Let&apos;s build something together.</h2>
+          <p class="section-desc">
+            Have a project idea, internship opportunity, or question? Send a message or reach out directly.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <span class="contact-label">Email</span>
+              <a href="mailto:fanaamha00@gmail.com" class="contact-value">fanaamha00@gmail.com</a>
+              <button type="button" class="copy-btn" id="copyEmailBtn" data-email="fanaamha00@gmail.com">
+                Copy Email
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/fana-amha" target="_blank" rel="noopener noreferrer" class="contact-value">
+                github.com/fana-amha
+              </a>
+              <span class="contact-note">Source code &amp; repositories</span>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-label">Repository</span>
+              <a href="https://github.com/fana-amha/CodeAlpha_Portfolio" target="_blank" rel="noopener noreferrer" class="contact-value">
+                CodeAlpha_Portfolio
+              </a>
+              <span class="contact-note">Portfolio source &amp; deployment</span>
+            </div>
+          </div>
+
+          <form
+            class="contact-form reveal reveal-delay"
+            id="contactForm"
+            name="contact"
+            method="POST"
+            data-netlify="true"
+            novalidate
+          >
+            <input type="hidden" name="form-name" value="contact" />
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nameInput">Your Name</label>
+                <input type="text" id="nameInput" name="name" placeholder="Jane Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="emailInput">Email Address</label>
+                <input type="email" id="emailInput" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subjectInput">Subject</label>
+              <input type="text" id="subjectInput" name="subject" placeholder="Collaboration or Internship Inquiry" required />
+            </div>
+
+            <div class="form-group">
+              <label for="messageInput">Message</label>
+              <textarea id="messageInput" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">
+                <span>Send Message</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="yearNow">2026</span> Fana Amha. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="https://github.com/fana-amha" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top" class="back-to-top" aria-label="Back to top">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="icon-btn modal-close" id="modalClose" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <span class="mono-tag" id="modalStack"></span>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <ul class="modal-highlights" id="modalHighlights"></ul>
+      <div class="modal-actions">
+        <a href="https://github.com/fana-amha" target="_blank" rel="noopener noreferrer" id="modalRepoLink" class="btn btn-primary">
+          View on GitHub
+        </a>
+        <button type="button" class="btn btn-outline" id="modalDismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
